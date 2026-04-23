@@ -19,3 +19,4 @@ Route::get('/home', [HomeController::class, 'dashboard'])->name('home');
 //testing master template
 Route::get('/master', function() {return view('layout/master');});
 
+Route::get('/about', function() {return view('layout/about');});
